@@ -31,8 +31,8 @@
   ],
   "namespace": "f5fdb08368b845aa9c27df5cb6995a24",
   "status": "ACTIVE",
-  "creationDate": "2026-11-03T13:55:20.211Z",
-  "lastModifiedDate": "2026-11-03T13:55:20.211Z",
+  "creationDate": "2026-05-13T15:42:04.089Z",
+  "lastModifiedDate": "2026-11-23T17:57:01.955Z",
   "customAttributes": {},
   "entitlementName": "5034d5079436421d98265b2a650b1987",
   "entitlementType": "EXECUTABLE",
@@ -41,7 +41,9 @@
     {
       "id": "f1647dc52a8d4bf9b5a5e26789ffdd88",
       "appId": "b035a07c38014c2ca7d15ff634a41b8a",
-      "platform": []
+      "platform": [
+        "Windows"
+      ]
     }
   ],
   "developer": "Hooded Horse Inc",

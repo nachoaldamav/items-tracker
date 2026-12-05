@@ -35,7 +35,7 @@
   "namespace": "173d783680df4fba92423e189f6df67d",
   "status": "ACTIVE",
   "creationDate": "2023-10-18T14:57:17.926Z",
-  "lastModifiedDate": "2026-11-09T08:39:38.605Z",
+  "lastModifiedDate": "2026-11-23T20:33:01.364Z",
   "customAttributes": {
     "FolderName": {
       "type": "STRING",
@@ -47,11 +47,11 @@
   "itemType": "DURABLE",
   "releaseInfo": [
     {
-      "id": "3f01e148f9124f279c39f68fecd1fd43",
+      "id": "06e9bc1c5e3d4401ad1f2a1cfc4a3c6c",
       "appId": "d05556eb7c014604a71551f0a6c5a60b",
       "platform": [
-        "Windows",
-        "Win32"
+        "Win32",
+        "Windows"
       ]
     }
   ],
