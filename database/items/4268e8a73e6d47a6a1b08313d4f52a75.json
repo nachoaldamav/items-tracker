@@ -34,8 +34,8 @@
   ],
   "namespace": "ad737f96caef4ffaaf10cd5fa07157d7",
   "status": "ACTIVE",
-  "creationDate": "2025-05-22T15:47:10.057Z",
-  "lastModifiedDate": "2025-05-22T15:47:10.057Z",
+  "creationDate": "2025-04-07T08:28:31.040Z",
+  "lastModifiedDate": "2026-11-27T11:29:48.371Z",
   "customAttributes": {
     "FolderName": {
       "type": "STRING",
@@ -49,14 +49,18 @@
     {
       "id": "b15433e4a52e41358e411db19a6f7e1e",
       "appId": "90040bc6b5a34e76a753954cf9ff14fb",
-      "platform": []
+      "platform": [
+        "Win32",
+        "Windows",
+        "Mac"
+      ]
     }
   ],
   "developer": "Owlcat Games",
   "developerId": "o-c6k6ayaqexs4ufuzfxhjmwlenpzkxk",
   "endOfSupport": false,
   "ageGatings": {},
-  "applicationId": "",
+  "applicationId": "fghi4567Z4GdhCjXSYIpz7FAR9bxNnV8",
   "requiresSecureAccount": false,
   "unsearchable": false
 }
