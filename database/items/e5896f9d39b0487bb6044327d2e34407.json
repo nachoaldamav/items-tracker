@@ -35,8 +35,12 @@
   "namespace": "e7edf6103a6543fabee1c567589909f1",
   "status": "ACTIVE",
   "creationDate": "2025-05-20T11:15:12.873Z",
-  "lastModifiedDate": "2026-10-20T15:25:27.822Z",
+  "lastModifiedDate": "2026-11-24T14:37:11.424Z",
   "customAttributes": {
+    "CloudSaveFolder": {
+      "type": "STRING",
+      "value": "{AppData}/../LocalLow/BlindDescent/Saved/"
+    },
     "FolderName": {
       "type": "STRING",
       "value": "BlindDescentb2e54"
@@ -58,6 +62,7 @@
   "developerId": "o-ptrc3tlq66gg7gsku56pwafjwzs23b",
   "endOfSupport": false,
   "ageGatings": {},
+  "applicationId": "fghi4567sLSjoA85pgcEU4SkHNxIVOAi",
   "requiresSecureAccount": false,
   "unsearchable": false
 }
