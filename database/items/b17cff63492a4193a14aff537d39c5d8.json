@@ -1,0 +1,46 @@
+{
+  "id": "b17cff63492a4193a14aff537d39c5d8",
+  "title": "FortniteSalute_ModularContent",
+  "description": "FortniteSalute_ModularContent",
+  "categories": [
+    {
+      "path": "hidden"
+    }
+  ],
+  "namespace": "fn",
+  "status": "ACTIVE",
+  "creationDate": "2026-12-04T15:37:27.952Z",
+  "lastModifiedDate": "2026-12-04T15:37:31.879Z",
+  "customAttributes": {
+    "remove_for_account_deprovision": {
+      "type": "STRING",
+      "value": "true"
+    },
+    "UseAccessControl": {
+      "type": "STRING",
+      "value": "false"
+    },
+    "CanSkipKoreanIdVerification": {
+      "type": "STRING",
+      "value": "true"
+    }
+  },
+  "entitlementName": "b17cff63492a4193a14aff537d39c5d8",
+  "entitlementType": "EXECUTABLE",
+  "itemType": "DURABLE",
+  "releaseInfo": [
+    {
+      "id": "ce4ea4c09fa045b2bcbddac73ee2bdc8",
+      "appId": "415aa6b086fc4865bf51f6ff04e8fcc7",
+      "platform": [
+        "Windows"
+      ]
+    }
+  ],
+  "developer": "Epic Games",
+  "developerId": "o-aa83a0a9bc45e98c80c1b1c9d92e9e",
+  "endOfSupport": false,
+  "ageGatings": {},
+  "requiresSecureAccount": false,
+  "unsearchable": false
+}

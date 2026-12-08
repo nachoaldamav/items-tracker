@@ -1,0 +1,50 @@
+{
+  "id": "8e607f6251b54a2799abdf2fcf782878",
+  "title": "FortniteSalute_StWContent",
+  "description": "FortniteSalute_StWContent",
+  "categories": [
+    {
+      "path": "hidden"
+    }
+  ],
+  "namespace": "fn",
+  "status": "ACTIVE",
+  "creationDate": "2026-12-04T15:37:17.057Z",
+  "lastModifiedDate": "2026-12-04T15:37:21.675Z",
+  "customAttributes": {
+    "remove_for_account_deprovision": {
+      "type": "STRING",
+      "value": "true"
+    },
+    "UseAccessControl": {
+      "type": "STRING",
+      "value": "false"
+    },
+    "AdditionalCommandLine": {
+      "type": "STRING",
+      "value": "-epicapp=FortniteSalute -IslandOverride=campaign"
+    },
+    "CanSkipKoreanIdVerification": {
+      "type": "STRING",
+      "value": "true"
+    }
+  },
+  "entitlementName": "8e607f6251b54a2799abdf2fcf782878",
+  "entitlementType": "EXECUTABLE",
+  "itemType": "DURABLE",
+  "releaseInfo": [
+    {
+      "id": "4da6ff1b09034561b20cf84d60721aff",
+      "appId": "5208e66189d54eb28acc5157cd1e3e98",
+      "platform": [
+        "Windows"
+      ]
+    }
+  ],
+  "developer": "Epic Games",
+  "developerId": "o-aa83a0a9bc45e98c80c1b1c9d92e9e",
+  "endOfSupport": false,
+  "ageGatings": {},
+  "requiresSecureAccount": false,
+  "unsearchable": false
+}

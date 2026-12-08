@@ -1,0 +1,50 @@
+{
+  "id": "18a0e1f3f0504acca5b4a43e37d9c9db",
+  "title": "FortniteSalute_JunoContent",
+  "description": "FortniteSalute_JunoContent",
+  "categories": [
+    {
+      "path": "hidden"
+    }
+  ],
+  "namespace": "fn",
+  "status": "ACTIVE",
+  "creationDate": "2026-12-04T15:37:17.500Z",
+  "lastModifiedDate": "2026-12-04T15:37:24.434Z",
+  "customAttributes": {
+    "remove_for_account_deprovision": {
+      "type": "STRING",
+      "value": "true"
+    },
+    "UseAccessControl": {
+      "type": "STRING",
+      "value": "false"
+    },
+    "AdditionalCommandLine": {
+      "type": "STRING",
+      "value": "-epicapp=FortniteSalute -IslandOverride=playlist_juno"
+    },
+    "CanSkipKoreanIdVerification": {
+      "type": "STRING",
+      "value": "true"
+    }
+  },
+  "entitlementName": "18a0e1f3f0504acca5b4a43e37d9c9db",
+  "entitlementType": "EXECUTABLE",
+  "itemType": "DURABLE",
+  "releaseInfo": [
+    {
+      "id": "b3fb4ffc5d8b454eac8e89c1e3bc670e",
+      "appId": "5c63f0d5f7884a7aa952bc8c89df8f85",
+      "platform": [
+        "Windows"
+      ]
+    }
+  ],
+  "developer": "Epic Games",
+  "developerId": "o-aa83a0a9bc45e98c80c1b1c9d92e9e",
+  "endOfSupport": false,
+  "ageGatings": {},
+  "requiresSecureAccount": false,
+  "unsearchable": false
+}
