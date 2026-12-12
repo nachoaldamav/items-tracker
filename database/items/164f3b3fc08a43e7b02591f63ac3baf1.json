@@ -1,7 +1,7 @@
 {
   "id": "164f3b3fc08a43e7b02591f63ac3baf1",
   "title": "Cronos: Lazarus",
-  "description": "Cronos: Lazarus",
+  "description": "Wield the Warden's power in this combat-heavy expansion to Cronos: The New Dawn. Teleport, strike, and outrun a relentless hunter as you race to revive a lost Essence before the Collective closes in on you.",
   "keyImages": [
     {
       "type": "DieselGameBox",
@@ -32,14 +32,25 @@
   "namespace": "d234693ac1fb4c72a55b689d854b4f2a",
   "status": "ACTIVE",
   "creationDate": "2026-05-21T13:09:04.346Z",
-  "lastModifiedDate": "2026-10-29T15:18:07.689Z",
+  "lastModifiedDate": "2026-12-03T14:57:50.895Z",
+  "customAttributes": {},
   "entitlementName": "164f3b3fc08a43e7b02591f63ac3baf1",
   "entitlementType": "EXECUTABLE",
   "itemType": "DURABLE",
+  "releaseInfo": [
+    {
+      "id": "b597662a48ec4456bf3f2dd5b7e546f9",
+      "appId": "9f0b4bd905a94548b076c9c2f24c3d35",
+      "platform": [
+        "Windows"
+      ]
+    }
+  ],
   "developer": "Bloober Team",
   "developerId": "o-8nzuqrvr3dvkn9l7dydvhkekqd3xa9",
   "endOfSupport": false,
   "ageGatings": {},
+  "applicationId": "",
   "requiresSecureAccount": false,
   "unsearchable": false
 }
