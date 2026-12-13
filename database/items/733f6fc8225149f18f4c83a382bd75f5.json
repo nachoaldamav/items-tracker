@@ -34,8 +34,8 @@
   ],
   "namespace": "0e5f128f0aa64308a98917bd334f142b",
   "status": "ACTIVE",
-  "creationDate": "2024-08-27T20:42:31.630Z",
-  "lastModifiedDate": "2024-08-27T20:42:31.630Z",
+  "creationDate": "2024-08-21T14:50:42.558Z",
+  "lastModifiedDate": "2026-11-30T16:56:46.062Z",
   "customAttributes": {
     "FolderName": {
       "type": "STRING",
@@ -49,7 +49,9 @@
     {
       "id": "3f4bdc93cbb54285a6b79b757534e242",
       "appId": "bacb90d8cbbe42db808cc6645d0c9b81",
-      "platform": []
+      "platform": [
+        "Windows"
+      ]
     }
   ],
   "developer": "Atari",
