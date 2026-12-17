@@ -35,7 +35,7 @@
   "namespace": "ae565113ca3b4892afd6f196a6f1b5ea",
   "status": "ACTIVE",
   "creationDate": "2023-04-13T21:01:59.160Z",
-  "lastModifiedDate": "2026-09-19T20:29:05.644Z",
+  "lastModifiedDate": "2026-12-08T17:14:55.230Z",
   "customAttributes": {
     "CloudSaveFolder_MAC": {
       "type": "STRING",
@@ -63,7 +63,8 @@
       "appId": "1fa583f297b34899b3708d81ae479efe",
       "platform": [
         "Win32",
-        "Windows"
+        "Windows",
+        "Mac"
       ]
     }
   ],
