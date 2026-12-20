@@ -5,22 +5,22 @@
   "keyImages": [
     {
       "type": "DieselGameBox",
-      "url": "https://cdn1.epicgames.com/spt-assets/e715059f8f5d4313bd37c184004de198/united-football-t1g12.png",
-      "md5": "de57fb601903076c0b47e9e0473ac551",
+      "url": "https://cdn1.epicgames.com/spt-assets/e715059f8f5d4313bd37c184004de198/united-football-sfl9t.jpg",
+      "md5": "4cfe8461fa0a9f72a85675f8a26db458",
       "width": 2560,
       "height": 1440,
-      "size": 2915549,
-      "uploadedDate": "2023-11-11T10:12:01.007Z",
+      "size": 965539,
+      "uploadedDate": "2026-12-14T09:24:40.299Z",
       "alt": "United Football Offer"
     },
     {
       "type": "DieselGameBoxTall",
-      "url": "https://cdn1.epicgames.com/spt-assets/e715059f8f5d4313bd37c184004de198/united-football-1a7u9.png",
-      "md5": "94ba6925b84d473377183cff9dc0d205",
+      "url": "https://cdn1.epicgames.com/spt-assets/e715059f8f5d4313bd37c184004de198/united-football-1y2ti.png",
+      "md5": "2698c6f00b4c6ce842e1db97190b4461",
       "width": 1200,
       "height": 1600,
-      "size": 1143323,
-      "uploadedDate": "2023-11-11T10:12:22.441Z",
+      "size": 2700320,
+      "uploadedDate": "2026-12-14T09:24:24.770Z",
       "alt": "Download United Football Offer"
     }
   ],
@@ -35,7 +35,7 @@
   "namespace": "1d310592736346c7a93dc20b92a394d2",
   "status": "ACTIVE",
   "creationDate": "2023-10-27T12:26:04.483Z",
-  "lastModifiedDate": "2025-11-05T19:23:15.364Z",
+  "lastModifiedDate": "2026-12-17T09:27:36.459Z",
   "customAttributes": {
     "FolderName": {
       "type": "STRING",
@@ -50,9 +50,9 @@
       "id": "8e07f3f69d3a4c559e48b2d746275ef5",
       "appId": "d0c8c97f071e40b09237d331fd38e14d",
       "platform": [
+        "Mac",
         "Win32",
-        "Windows",
-        "Mac"
+        "Windows"
       ]
     }
   ],
@@ -60,6 +60,7 @@
   "developerId": "o-ptb5ahvdv2ts38kbhmt2ljuh8mbcsy",
   "endOfSupport": false,
   "ageGatings": {},
+  "applicationId": "fghi4567vRQLBo2FZ6wN8TKNHqMCQX2l",
   "requiresSecureAccount": false,
   "unsearchable": false
 }
