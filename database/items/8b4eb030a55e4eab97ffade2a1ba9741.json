@@ -34,9 +34,13 @@
   ],
   "namespace": "b38d137958bf4a75add13f31967f7f2e",
   "status": "ACTIVE",
-  "creationDate": "2024-11-07T06:54:29.899Z",
-  "lastModifiedDate": "2024-11-07T06:54:29.899Z",
+  "creationDate": "2024-10-23T13:59:57.056Z",
+  "lastModifiedDate": "2026-12-17T03:10:39.170Z",
   "customAttributes": {
+    "CloudSaveFolder": {
+      "type": "STRING",
+      "value": "{AppData}/../LocalLow/LiquidMeowGames/Messy Up/EpicPC/{EpicID}/"
+    },
     "FolderName": {
       "type": "STRING",
       "value": "MessyUp"
@@ -49,7 +53,9 @@
     {
       "id": "8760439d31f74fc2a4a5c361e8d12e02",
       "appId": "9ef5c551818247739d53f0437b91ddb5",
-      "platform": []
+      "platform": [
+        "Windows"
+      ]
     }
   ],
   "developer": "Hangzhou Liquid Meow Network Technology Co., Ltd",
