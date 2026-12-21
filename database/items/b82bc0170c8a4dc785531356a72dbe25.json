@@ -35,7 +35,7 @@
   "namespace": "1d310592736346c7a93dc20b92a394d2",
   "status": "ACTIVE",
   "creationDate": "2023-10-27T12:26:04.483Z",
-  "lastModifiedDate": "2026-12-17T09:27:36.459Z",
+  "lastModifiedDate": "2026-12-21T09:15:22.984Z",
   "customAttributes": {
     "FolderName": {
       "type": "STRING",
@@ -50,9 +50,9 @@
       "id": "8e07f3f69d3a4c559e48b2d746275ef5",
       "appId": "d0c8c97f071e40b09237d331fd38e14d",
       "platform": [
-        "Mac",
         "Win32",
-        "Windows"
+        "Windows",
+        "Mac"
       ]
     }
   ],
