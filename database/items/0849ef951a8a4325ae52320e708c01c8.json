@@ -5,12 +5,12 @@
   "keyImages": [
     {
       "type": "DieselGameBox",
-      "url": "https://cdn1.epicgames.com/spt-assets/310f0b261fdf409990f9600bb1cfcfb4/eternium-1st9w.jpg",
-      "md5": "d06aa925a463883336222e4cc079bc10",
+      "url": "https://cdn1.epicgames.com/spt-assets/310f0b261fdf409990f9600bb1cfcfb4/eternium-y9kdh.jpg",
+      "md5": "e3857043fdb6ab0c8e0d8bea4d557dd3",
       "width": 2560,
       "height": 1440,
-      "size": 1950895,
-      "uploadedDate": "2023-12-05T19:08:40.733Z",
+      "size": 515001,
+      "uploadedDate": "2026-12-16T18:34:28.106Z",
       "alt": "Eternium Offer"
     },
     {
@@ -35,7 +35,7 @@
   "namespace": "7957c388e44f4467a33496ce06d11020",
   "status": "ACTIVE",
   "creationDate": "2022-09-13T00:54:49.259Z",
-  "lastModifiedDate": "2026-12-14T20:27:18.082Z",
+  "lastModifiedDate": "2026-12-21T22:26:00.384Z",
   "customAttributes": {
     "FolderName": {
       "type": "STRING",
@@ -50,9 +50,9 @@
       "id": "35f6ccfa4df74efa9e33ce8bb3b690f9",
       "appId": "87348e33f1af4ee7885603c79e17835d",
       "platform": [
-        "Mac",
         "Win32",
-        "Windows"
+        "Windows",
+        "Mac"
       ]
     }
   ],
