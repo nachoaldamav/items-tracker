@@ -35,7 +35,7 @@
   "namespace": "da1f78693e5f4a6888297c9362b1144e",
   "status": "ACTIVE",
   "creationDate": "2023-03-09T19:23:44.595Z",
-  "lastModifiedDate": "2023-05-06T12:54:38.424Z",
+  "lastModifiedDate": "2026-12-24T20:51:13.158Z",
   "customAttributes": {
     "CloudSaveFolder": {
       "type": "STRING",
@@ -51,11 +51,11 @@
   "itemType": "DURABLE",
   "releaseInfo": [
     {
-      "id": "4e61d51648f043288a88c2aa2c26bf43",
+      "id": "93bab72aa9b947ba923d190879a057c8",
       "appId": "dd4435a49aba4387a7d2249a02c37beb",
       "platform": [
-        "Windows",
-        "Win32"
+        "Win32",
+        "Windows"
       ]
     }
   ],

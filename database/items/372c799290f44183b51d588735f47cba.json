@@ -1,7 +1,7 @@
 {
   "id": "372c799290f44183b51d588735f47cba",
   "title": "Earniverse",
-  "description": "Earniverse",
+  "description": "The next-generation AI and VR-compatible Metaverse featuring a 1 080 km² open-world map. Accessible for free, players can enjoy immersive gameplay while developing their own land within a AAA-quality graphics environment!",
   "keyImages": [
     {
       "type": "DieselGameBox",
@@ -35,15 +35,15 @@
   "namespace": "c9eef872f5fb4b6e95e4ba4ea028b194",
   "status": "ACTIVE",
   "creationDate": "2023-04-14T13:01:16.052Z",
-  "lastModifiedDate": "2025-07-16T20:19:39.779Z",
+  "lastModifiedDate": "2026-12-29T17:29:59.285Z",
   "customAttributes": {
     "CloudSaveFolder": {
       "type": "STRING",
-      "value": "{AppData}/../Roaming/Earniverse/{EpicID}/"
+      "value": "{AppData}/../LocalLow/Earniverse/Saved/SaveGames/"
     },
     "FolderName": {
       "type": "STRING",
-      "value": "Earniverse_Demo"
+      "value": "Earniverse"
     }
   },
   "entitlementName": "372c799290f44183b51d588735f47cba",
@@ -51,7 +51,7 @@
   "itemType": "DURABLE",
   "releaseInfo": [
     {
-      "id": "76d77e358a724f6ebd18e31f0475ef43",
+      "id": "5d15a9c4c0ef4db180ee9771b2217342",
       "appId": "d842fd3f6ce1442680de9d35fe1ae005",
       "platform": [
         "Windows"
